@@ -1,17 +1,17 @@
 # Tips:  
-##1. Add a bin directory in your home folder and add a script with the following:
+###1. Add a bin directory in your home folder and add a script with the following:
 \#!/bin/sh
 python /home/USER/bin/forEach.py "$@"
 
-##2. Copy the forEach.py script to the same directory
+###2. Copy the forEach.py script to the same directory
 
-##3. Add an alias to your .bashrc file like so:
+###3. Add an alias to your .bashrc file like so:
 alias forEach='/home/USER/bin/forEach'
 
 #Usage: 
 Ex:
 forEach -cmd "rm {0}" -args fileOne.txt fileTwo.pdf fileThree.conf
-## Result: 
+### Result: 
 rm fileOne.txt
 rm fileTwo.txt
 rm fileThree.conf
@@ -19,7 +19,7 @@ rm fileThree.conf
 
 Ex: 
 forEach -cmd "openssl dgst -{1} {0}" -args fileOne.txt fileTwo.txt -args sha256 sha512
-## Result
+### Result
 openssl dgst -sha256 fileOne.txt
 openssl dgst -sha512 fileOne.txt
 openssl dgst -sha256 fileTwo.txt
