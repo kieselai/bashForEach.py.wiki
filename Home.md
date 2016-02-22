@@ -12,18 +12,26 @@ alias forEach='/home/USER/bin/forEach'
 Ex:
 forEach -cmd "rm {0}" -args fileOne.txt fileTwo.pdf fileThree.conf
 ### Result: 
-rm fileOne.txt
-rm fileTwo.txt
-rm fileThree.conf
+
+rm fileOne.txt 
+
+rm fileTwo.txt 
+
+rm fileThree.conf 
 
 
 Ex: 
 forEach -cmd "openssl dgst -{1} {0}" -args fileOne.txt fileTwo.txt -args sha256 sha512
 ### Result
+
 openssl dgst -sha256 fileOne.txt
+
 openssl dgst -sha512 fileOne.txt
+
 openssl dgst -sha256 fileTwo.txt
+
 openssl dgst -sha512 fileTwo.txt
+
 
 #Notes:
 For each set of arguments, every possible combination of those arguments is ran.  So for the last example, each file is ran through each hash algorithm to produce multiple hashes per algorithm, per file.  
