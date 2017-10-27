@@ -25,7 +25,7 @@ For this example, the --combos flag was **NOT** used.  In this case, the nth ele
 
 # Command line help menu:
 
-usage: bashForEach.py [-h] [--cmd CMD]
+`usage: bashForEach.py [-h] [--cmd CMD]
                       [--args ARGUMENTLIST [ARGUMENTLIST ...]] [--combos] [-v]
 
 optional arguments:
@@ -58,4 +58,4 @@ optional arguments:
                         the list is combined with all possible options from
                         previous argument lists. The nth argument list
                         correlates to the nth argument placeholder index.
-  -v, --verbose
+  -v, --verbose`
