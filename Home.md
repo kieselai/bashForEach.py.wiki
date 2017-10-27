@@ -25,37 +25,37 @@ For this example, the --combos flag was **NOT** used.  In this case, the nth ele
 
 # Command line help menu:
 
-`usage: bashForEach.py [-h] [--cmd CMD]`
-                      `[--args ARGUMENTLIST [ARGUMENTLIST ...]] [--combos] [-v]`
+usage: bashForEach.py [-h] [--cmd CMD]
+                      [--args ARGUMENTLIST [ARGUMENTLIST ...]] [--combos] [-v]
 
-`optional arguments:`
-  `-h, --help            show this help message and exit`
-  `--cmd CMD`
-  `--args ARGUMENTLIST [ARGUMENTLIST ...]`
-                        `For each set of arguments to be used in the given`
-                        `command, use the --args flag followed by a list of`
-                        `arguments to be used for the nth argument position.`
-                        `===================================================`
-                        `EX:`
-                        `===================================================`
-                        `--args fileone.txt filetwo.txt filethree.txt --args`
-                        `someoption_1 someoption_2 someoption_3`
-  `--combos              Flag that specifies that Combination Arguments are`
-                        `used instead of Indexed Arguments.`
-                        `===================================================`
-                        `Indexed Arguments: Each argument list is expected to`
-                        `be the same length. The number of commands is equal to`
-                        `the number of arguments provided in each list. The nth`
-                        `element in all of the argument lists coorelates to the`
-                        `nth command executed. Likewise, the nth argument list`
-                        `contains a list of each option to be ran with the nth`
-                        `argument.`
-                        `===================================================`
-                        `Combination Arguments: Argument lists can be any`
-                        `length greater than 0. The number of commmands is`
-                        `equal to the number of possible combinations of all`
-                        `argument lists. For each argument list, each option in`
-                        `the list is combined with all possible options from`
-                        `previous argument lists. The nth argument list`
-                        `correlates to the nth argument placeholder index.`
-  `-v, --verbose`
+optional arguments:
+  -h, --help            show this help message and exit
+  --cmd CMD
+  --args ARGUMENTLIST [ARGUMENTLIST ...]
+                        For each set of arguments to be used in the given
+                        command, use the --args flag followed by a list of
+                        arguments to be used for the nth argument position.
+                        ===================================================
+                        EX:
+                        ===================================================
+                        --args fileone.txt filetwo.txt filethree.txt --args
+                        someoption_1 someoption_2 someoption_3
+  --combos              Flag that specifies that Combination Arguments are
+                        used instead of Indexed Arguments.
+                        ===================================================
+                        Indexed Arguments: Each argument list is expected to
+                        be the same length. The number of commands is equal to
+                        the number of arguments provided in each list. The nth
+                        element in all of the argument lists coorelates to the
+                        nth command executed. Likewise, the nth argument list
+                        contains a list of each option to be ran with the nth
+                        argument.
+                        ===================================================
+                        Combination Arguments: Argument lists can be any
+                        length greater than 0. The number of commmands is
+                        equal to the number of possible combinations of all
+                        argument lists. For each argument list, each option in
+                        the list is combined with all possible options from
+                        previous argument lists. The nth argument list
+                        correlates to the nth argument placeholder index.
+  -v, --verbose
